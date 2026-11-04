@@ -3,7 +3,7 @@
     videoDrivers = [ "nvidia" ];
     xkb = {
       layout = "us";
-      variant = "";
+      variant = "colemak";
       options = "";
     };
   };

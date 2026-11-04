@@ -128,7 +128,7 @@
 
   };
   plugins = {
-    enabled = [ ];
+    enabled = [ "kay/kbdstat-heatmap" ];
   };
   shell = {
     app_icon_colorize = false;

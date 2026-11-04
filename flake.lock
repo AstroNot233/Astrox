@@ -6,17 +6,17 @@
         "rust-overlay": "rust-overlay"
       },
       "locked": {
-        "lastModified": 1792972315,
-        "narHash": "sha256-mjR9yYYlMVEztOTjSdq5U8wT9KaKuLUUE9nkjPWc4kE=",
-        "ref": "nomore-db/settings",
-        "rev": "bb2aa929d4e913016a644d5cc5cd0a926bc50c6d",
+        "lastModified": 1793533403,
+        "narHash": "sha256-buTEj6qeZfl+NE0f4R8ZdzdISIoMcpabJRpbxkQbD9I=",
+        "ref": "refs/heads/main",
+        "rev": "b8bae86a461557768d607708f0924bca21ca7437",
         "shallow": true,
         "submodules": true,
         "type": "git",
         "url": "ssh://git@github.com/Axolotl-Launcher/Axolotl.git"
       },
       "original": {
-        "ref": "nomore-db/settings",
+        "rev": "b8bae86a461557768d607708f0924bca21ca7437",
         "shallow": true,
         "type": "git",
         "url": "ssh://git@github.com/Axolotl-Launcher/Axolotl.git"
@@ -29,10 +29,10 @@
         ]
       },
       "locked": {
-        "lastModified": 1793033486,
-        "narHash": "sha256-fXVURa0+CSCgaxLt8tmPNJq2U+fGYOwbk5j2YUe7kSc=",
+        "lastModified": 1793757180,
+        "narHash": "sha256-gyV7AtCwLnOImcrfSETP4J3Ie96bz19DY47B7m7Y3HM=",
         "ref": "master",
-        "rev": "7db163b2aee7e410e396b48aed02f646d742b9b8",
+        "rev": "b787c48e2ec57a9d098f5c2721882a3bc1e16f97",
         "shallow": true,
         "type": "git",
         "url": "ssh://git@github.com/nix-community/home-manager.git"
@@ -44,13 +44,34 @@
         "url": "ssh://git@github.com/nix-community/home-manager.git"
       }
     },
+    "kbdstat": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1793763672,
+        "narHash": "sha256-1LReSQQpe14r7J2DTDOTWNwX93A7ZCoGW+Ia1SZS4FA=",
+        "ref": "refs/heads/main",
+        "rev": "d9b01703d4f6068112e21be25ec4d0434059f89f",
+        "shallow": true,
+        "type": "git",
+        "url": "ssh://git@codeberg.org/AstroNot233/KbdStat.git"
+      },
+      "original": {
+        "shallow": true,
+        "type": "git",
+        "url": "ssh://git@codeberg.org/AstroNot233/KbdStat.git"
+      }
+    },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1792773339,
-        "narHash": "sha256-rZLrzrC6i+jnTAlvPZHogKDulY7WWDEv9hJeHieO7Zw=",
+        "lastModified": 1793341285,
+        "narHash": "sha256-Y1CiZ4SoBUjLQyQM/pY+rS2dXD3CHLPstF0lmOc73D4=",
         "owner": "nixos",
         "repo": "nixpkgs",
-        "rev": "3ec636362e1816bc2f0888fa0fa2c69f1bc9e504",
+        "rev": "1c89083e451e891152365b799595cf7790a43325",
         "type": "github"
       },
       "original": {
@@ -62,10 +83,10 @@
     },
     "nixpkgs_2": {
       "locked": {
-        "lastModified": 1792773339,
-        "narHash": "sha256-rZLrzrC6i+jnTAlvPZHogKDulY7WWDEv9hJeHieO7Zw=",
+        "lastModified": 1793540411,
+        "narHash": "sha256-fiPJ88izTVucjeo2EQ3jk4aWmLg03I1D4vxnX2QjEgE=",
         "ref": "nixos-unstable",
-        "rev": "3ec636362e1816bc2f0888fa0fa2c69f1bc9e504",
+        "rev": "0bb2eedc20e4739f29e8045034f2828ad7054f8f",
         "shallow": true,
         "type": "git",
         "url": "ssh://git@github.com/NixOS/nixpkgs.git"
@@ -102,6 +123,7 @@
       "inputs": {
         "axlmc": "axlmc",
         "home-manager": "home-manager",
+        "kbdstat": "kbdstat",
         "nixpkgs": "nixpkgs_2",
         "plangothic": "plangothic"
       }
@@ -114,11 +136,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1792913333,
-        "narHash": "sha256-wjoZGhxH/Yr+OsFRpNyV9DpMGQIdNEjjAOinfzQvadk=",
+        "lastModified": 1793434469,
+        "narHash": "sha256-+sgVNI2c67di+XIeMaz5KSei4T65kX68s5Nl0E5Gzbc=",
         "owner": "oxalica",
         "repo": "rust-overlay",
-        "rev": "fad80eb74614f7dc37c1c83df8caae64361eda22",
+        "rev": "6ecf534a7c16e7c969f26838fdd8c93597ae93f3",
         "type": "github"
       },
       "original": {

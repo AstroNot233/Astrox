@@ -1,0 +1,56 @@
+# Keyboard usage heatmap, drawn from what kbdstat records on this machine.
+id = "kay/kbdstat-heatmap"
+name = "Keyboard heatmap"
+version = "1.0.0"
+plugin_api = 43
+author = "kay"
+license = "MIT"
+icon = "keyboard"
+description = "Shows which keys are pressed most, laid out the way the keyboard is."
+tags = ["keyboard", "statistics"]
+dependencies = ["kbdstat"]
+
+[[desktop_widget]]
+id = "heatmap"
+entry = "heatmap.luau"
+
+  [[desktop_widget.setting]]
+  key = "window"
+  type = "select"
+  label_key = "settings.window.label"
+  description_key = "settings.window.description"
+  default = "7d"
+  options = [
+    { value = "1d", label_key = "settings.window.day" },
+    { value = "7d", label_key = "settings.window.week" },
+    { value = "30d", label_key = "settings.window.month" },
+    { value = "all", label_key = "settings.window.all" },
+  ]
+
+  [[desktop_widget.setting]]
+  key = "cell"
+  type = "int"
+  label_key = "settings.cell.label"
+  description_key = "settings.cell.description"
+  default = 26
+  min = 12
+  max = 64
+
+  [[desktop_widget.setting]]
+  key = "show_labels"
+  type = "bool"
+  label_key = "settings.show_labels.label"
+  default = true
+
+# Live keystroke overlay: a click-through layer that shows the current chord and
+# the last few confirmed ones.
+[[layer]]
+id = "keys"
+entry = "keys.luau"
+layer = "overlay"
+anchors = ["bottom"]
+exclusive_zone = 0
+click_through = true
+output = "focused"
+visible = true
+margins = { bottom = 60 }

@@ -20,10 +20,16 @@
       shallow = true;
       inputs.nixpkgs.follows = "nixpkgs";
     };
+    kbdstat = {
+      type = "git";
+      url = "ssh://git@codeberg.org/AstroNot233/KbdStat.git";
+      shallow = true;
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
     axlmc = {
       type = "git";
       url = "ssh://git@github.com/Axolotl-Launcher/Axolotl.git";
-      ref = "nomore-db/settings";
+      rev = "b8bae86a461557768d607708f0924bca21ca7437";
       shallow = true;
     };
   };
@@ -52,7 +58,13 @@
           extraSpecialArgs = globalArgs;
           modules = [
             axlmc.homeModules
+            kbdstat.homeModules.default
             ./home
+            ({
+              nixpkgs.config = {
+                problems.handlers."gtk+".broken = "ignore";
+              };
+            })
           ];
         };
       };
