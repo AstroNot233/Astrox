@@ -41,6 +41,7 @@ binds {
     // Noctalia
     Mod+X repeat=false { spawn-sh "noctalia msg panel-toggle launcher"; }
     Mod+V repeat=false { spawn-sh "noctalia msg panel-toggle clipboard"; }
+    Mod+K repeat=false { spawn-sh "noctalia msg panel-toggle kay/kbdstat-heatmap:heat"; }
     Ctrl+Alt+Delete repeat=false { spawn-sh "noctalia msg panel-toggle session"; }
 
     // Screenshots

@@ -1,0 +1,18 @@
+{
+  "settings": {
+    "range": {
+      "label": "Time range",
+      "description": "Which part of the recorded history the heatmap covers; the calendar button in the widget toggles it.",
+      "today": "today",
+      "all": "everything"
+    },
+    "cell": {
+      "label": "Key size",
+      "description": "Pixels per key unit; a 2u key is twice as wide."
+    },
+    "show_labels": {
+      "label": "Show key labels",
+      "description": "Print the character on each key, which needs room in small cells."
+    }
+  }
+}

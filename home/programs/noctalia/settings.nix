@@ -125,7 +125,11 @@
     scale = 1.0;
   };
   plugin_settings = {
-
+    "kay/kbdstat-heatmap" = {
+      cell = 44;
+      range = "today";
+      show_labels = true;
+    };
   };
   plugins = {
     enabled = [ "kay/kbdstat-heatmap" ];

@@ -29,7 +29,7 @@
     axlmc = {
       type = "git";
       url = "ssh://git@github.com/Axolotl-Launcher/Axolotl.git";
-      rev = "b8bae86a461557768d607708f0924bca21ca7437";
+      rev = "f21f729f856a4d1d5a64c22837abb01267909168";
       shallow = true;
     };
   };

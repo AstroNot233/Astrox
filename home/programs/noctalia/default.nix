@@ -12,5 +12,7 @@
     ".local/share/noctalia/plugins/kbdstat-heatmap/heatmap.luau".source = ./plugins/kbdstat-heatmap/heatmap.luau;
     ".local/share/noctalia/plugins/kbdstat-heatmap/keys.luau".source = ./plugins/kbdstat-heatmap/keys.luau;
     ".local/share/noctalia/plugins/kbdstat-heatmap/chord.luau".source = ./plugins/kbdstat-heatmap/chord.luau;
+    ".local/share/noctalia/plugins/kbdstat-heatmap/keyicons.luau".source = ./plugins/kbdstat-heatmap/keyicons.luau;
+    ".local/share/noctalia/plugins/kbdstat-heatmap/shortcut.luau".source = ./plugins/kbdstat-heatmap/shortcut.luau;
   };
 }

@@ -1,0 +1,69 @@
+// Colemak letters; the number row keeps the keys in place but swaps the
+// digits to the Programmer Dvorak order 7 5 3 1 9 0 2 4 6 8, each digit
+// carrying the symbol US pairs with it (7&, 5%, 3#, 1!, 9(, 0), 2@, 4$, 6^, 8*).
+// No level3(ralt_switch): right Alt keeps its default Alt_R.
+default partial alphanumeric_keys modifier_keys
+xkb_symbols "basic" {
+
+    name[Group1] = "English (Colemak, Dvorak programmer digits)";
+
+    // number row, left side
+    key <TLDE> { [ grave,        asciitilde ] };
+    key <AE01> { [ 7,            ampersand ] };
+    key <AE02> { [ 5,            percent ] };
+    key <AE03> { [ 3,            numbersign ] };
+    key <AE04> { [ 1,            exclam ] };
+    key <AE05> { [ 9,            parenleft ] };
+
+    // number row, right side
+    key <AE06> { [ 0,            parenright ] };
+    key <AE07> { [ 2,            at ] };
+    key <AE08> { [ 4,            dollar ] };
+    key <AE09> { [ 6,            asciicircum ] };
+    key <AE10> { [ 8,            asterisk ] };
+    key <AE11> { [ minus,        underscore ] };
+    key <AE12> { [ equal,        plus ] };
+
+    // upper row
+    key <AD01> { [ q,            Q ] };
+    key <AD02> { [ w,            W ] };
+    key <AD03> { [ f,            F ] };
+    key <AD04> { [ p,            P ] };
+    key <AD05> { [ g,            G ] };
+    key <AD06> { [ j,            J ] };
+    key <AD07> { [ l,            L ] };
+    key <AD08> { [ u,            U ] };
+    key <AD09> { [ y,            Y ] };
+    key <AD10> { [ semicolon,    colon ] };
+    key <AD11> { [ bracketleft,  braceleft ] };
+    key <AD12> { [ bracketright, braceright ] };
+
+    // home row
+    key <AC01> { [ a,            A ] };
+    key <AC02> { [ r,            R ] };
+    key <AC03> { [ s,            S ] };
+    key <AC04> { [ t,            T ] };
+    key <AC05> { [ d,            D ] };
+    key <AC06> { [ h,            H ] };
+    key <AC07> { [ n,            N ] };
+    key <AC08> { [ e,            E ] };
+    key <AC09> { [ i,            I ] };
+    key <AC10> { [ o,            O ] };
+    key <AC11> { [ apostrophe,   quotedbl ] };
+    key <BKSL> { [ backslash,    bar ] };
+
+    // lower row
+    key <AB01> { [ z,            Z ] };
+    key <AB02> { [ x,            X ] };
+    key <AB03> { [ c,            C ] };
+    key <AB04> { [ v,            V ] };
+    key <AB05> { [ b,            B ] };
+    key <AB06> { [ k,            K ] };
+    key <AB07> { [ m,            M ] };
+    key <AB08> { [ comma,        less ] };
+    key <AB09> { [ period,       greater ] };
+    key <AB10> { [ slash,        question ] };
+
+    key <CAPS> { [ BackSpace ] };
+    key <BKSP> { [ Caps_Lock,    Caps_Lock ] };
+};

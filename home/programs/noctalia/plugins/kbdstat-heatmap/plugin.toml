@@ -10,24 +10,29 @@ description = "Shows which keys are pressed most, laid out the way the keyboard 
 tags = ["keyboard", "statistics"]
 dependencies = ["kbdstat"]
 
-[[desktop_widget]]
-id = "heatmap"
+# The Control Center has a fixed tab set, so the heatmap lives in a panel that
+# shares its slot: a shortcut tile on the Home tab opens it.
+[[panel]]
+id = "heat"
 entry = "heatmap.luau"
+width = 900
+height = "content"
+max_height = 420
+placement = "floating"
+position = "center"
 
-  [[desktop_widget.setting]]
-  key = "window"
+  [[panel.setting]]
+  key = "range"
   type = "select"
-  label_key = "settings.window.label"
-  description_key = "settings.window.description"
-  default = "7d"
+  label_key = "settings.range.label"
+  description_key = "settings.range.description"
+  default = "today"
   options = [
-    { value = "1d", label_key = "settings.window.day" },
-    { value = "7d", label_key = "settings.window.week" },
-    { value = "30d", label_key = "settings.window.month" },
-    { value = "all", label_key = "settings.window.all" },
+    { value = "today", label_key = "settings.range.today" },
+    { value = "all", label_key = "settings.range.all" },
   ]
 
-  [[desktop_widget.setting]]
+  [[panel.setting]]
   key = "cell"
   type = "int"
   label_key = "settings.cell.label"
@@ -36,11 +41,17 @@ entry = "heatmap.luau"
   min = 12
   max = 64
 
-  [[desktop_widget.setting]]
+  [[panel.setting]]
   key = "show_labels"
   type = "bool"
   label_key = "settings.show_labels.label"
   default = true
+
+# Quick-toggle tile for the Control Center Home row; add it from
+# Settings -> Control Center.
+[[shortcut]]
+id = "tile"
+entry = "shortcut.luau"
 
 # Live keystroke overlay: a click-through layer that shows the current chord and
 # the last few confirmed ones.

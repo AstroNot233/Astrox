@@ -3,8 +3,13 @@
 -- a new chord from the keys still held. The rules live in chord.luau.
 
 local Chord = require("./chord.luau")
+local KeyIcons = require("./keyicons.luau")
 
-local KEEP_MS = 5000
+-- Labels are rendered one at a time, so a cell size that puts plain text at 28px
+-- decides the rest: glyphs come out a little larger than the letters beside them.
+local KEY_CELL = 62
+
+local KEEP_MS = 3000
 local MAX_BLOCKS = 5
 
 local chord = Chord.new(KEEP_MS, MAX_BLOCKS)
@@ -21,9 +26,16 @@ end
 local function render()
   local children = {}
   for index, block in ipairs(chord.blocks) do
-    local text = table.concat(block.labels, " ")
-    if text == "" then
-      text = "..."
+    local labels = {}
+    if #block.labels == 0 then
+      table.insert(labels, ui.label({ text = "...", fontSize = 21, fontWeight = "bold" }))
+    end
+    for _, label in ipairs(block.labels) do
+      table.insert(labels, ui.label({
+        text = KeyIcons.text(label),
+        fontSize = math.max(8, KeyIcons.fontSize(label, KEY_CELL)),
+        fontWeight = "bold",
+      }))
     end
     table.insert(children, ui.column({
       key = "b" .. index,
@@ -36,7 +48,7 @@ local function render()
       align = "center",
       justify = "center",
     }, {
-      ui.label({ text = text, fontSize = 21, fontWeight = "bold" }),
+      ui.row({ gap = 8, align = "center" }, labels),
     }))
   end
   if failed then

@@ -2,8 +2,13 @@
   services.xserver = {
     videoDrivers = [ "nvidia" ];
     xkb = {
-      layout = "us";
-      variant = "colemak";
+      extraLayouts.colemak-dvp = {
+        description = "English (Colemak, Dvorak programmer digits)";
+        languages = [ "eng" ];
+        symbolsFile = ./xkb-symbols/colemak-dvp;
+      };
+      layout = "colemak-dvp";
+      variant = "";
       options = "";
     };
   };
