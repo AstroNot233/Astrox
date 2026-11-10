@@ -7,6 +7,11 @@ let
     temurin-jre-bin-21
     temurin-jre-bin-25
   ];
+  gameLibraries = with pkgs; [
+    libglvnd
+    libxkbcommon
+    wayland
+  ];
   toJreEntry = jre: {
     path = "${jre}/bin/java";
     full_version = jre.version;
@@ -37,6 +42,7 @@ in
     };
     launchEnv = {
       __EGL_EXTERNAL_PLATFORM_CONFIG_DIRS = "/run/opengl-driver/share/egl/egl_external_platform.d";
+      LD_LIBRARY_PATH = "${lib.makeLibraryPath gameLibraries}:/run/opengl-driver/lib";
     };
   };
 }

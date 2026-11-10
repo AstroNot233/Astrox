@@ -2,6 +2,7 @@
   cfgerror = builtins.readFile ./cfgerror.txt;
   "NixOS.png" = ./NixOS.png;
   "Minegrub" = ./Minegrub;
-  "colemak.vil" = ./colemak.vil;
+  "ortho.vil" = ./ortho.vil;
+  "colemak-programmer.xkb" = ./colemak-programmer.xkb;
   "plate.json" = ./plate.json;
 }

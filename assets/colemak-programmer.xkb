@@ -1,11 +1,7 @@
-// Colemak letters; the number row keeps the keys in place but swaps the
-// digits to the Programmer Dvorak order 7 5 3 1 9 0 2 4 6 8, each digit
-// carrying the symbol US pairs with it (7&, 5%, 3#, 1!, 9(, 0), 2@, 4$, 6^, 8*).
-// No level3(ralt_switch): right Alt keeps its default Alt_R.
-default partial alphanumeric_keys modifier_keys
+default partial alphanumeric_keys
 xkb_symbols "basic" {
 
-    name[Group1] = "English (Colemak, Dvorak programmer digits)";
+    name[Group1] = "English (Colemak Programmer)";
 
     // number row, left side
     key <TLDE> { [ grave,        asciitilde ] };
@@ -63,7 +59,4 @@ xkb_symbols "basic" {
     key <AB08> { [ comma,        less ] };
     key <AB09> { [ period,       greater ] };
     key <AB10> { [ slash,        question ] };
-
-    key <CAPS> { [ BackSpace ] };
-    key <BKSP> { [ Caps_Lock,    Caps_Lock ] };
 };

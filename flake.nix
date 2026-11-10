@@ -29,7 +29,7 @@
     axlmc = {
       type = "git";
       url = "ssh://git@github.com/Axolotl-Launcher/Axolotl.git";
-      rev = "f21f729f856a4d1d5a64c22837abb01267909168";
+      rev = "c19c80494c419cd5b45ca0c7423bdff6c11560bb";
       shallow = true;
     };
   };
@@ -60,11 +60,6 @@
             axlmc.homeModules
             kbdstat.homeModules.default
             ./home
-            ({
-              nixpkgs.config = {
-                problems.handlers."gtk+".broken = "ignore";
-              };
-            })
           ];
         };
       };
