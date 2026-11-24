@@ -29,6 +29,11 @@
     indent-guides = {
       render = true;
     };
+    soft-wrap = {
+      enable = true;
+      max-wrap = 24;
+      max-indent-retain = 16;
+    };
   };
   keys =
     let

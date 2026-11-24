@@ -29,7 +29,7 @@
     axlmc = {
       type = "git";
       url = "ssh://git@github.com/Axolotl-Launcher/Axolotl.git";
-      rev = "c19c80494c419cd5b45ca0c7423bdff6c11560bb";
+      rev = "f0e995afb03a757da3833caf0d625df26522df89";
       shallow = true;
     };
   };
@@ -66,9 +66,10 @@
       devShells = {
         ${hostPlatform}.default = nixpkgs.legacyPackages.${hostPlatform}.mkShell {
           packages = with nixpkgs.legacyPackages.${hostPlatform}; [
+            go
             mpich
             pnpm
-            go
+            python3
           ];
         };
       };
