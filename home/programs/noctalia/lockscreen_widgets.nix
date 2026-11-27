@@ -28,7 +28,6 @@
         layout = "compact";
         show_caps_lock = true;
         show_keyboard_layout = true;
-        show_login_buttons = false;
         show_unlock_hint = false;
       };
     };

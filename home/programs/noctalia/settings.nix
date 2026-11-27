@@ -135,7 +135,6 @@
     enabled = [ "kay/kbdstat-heatmap" ];
   };
   shell = {
-    app_icon_colorize = false;
     button_borders = true;
     card_borders = true;
     clipboard_auto_paste = "off";
@@ -226,9 +225,6 @@
   widget = {
     battery = {
       hide_when_plugged = true;
-    };
-    bluetooth = {
-      hide_when_adapater_off = true;
     };
     clock = {
       anchor = true;
