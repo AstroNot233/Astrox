@@ -6,7 +6,6 @@
       addons = with pkgs; [
         fcitx5-gtk
         fcitx5-rime
-        catppuccin-fcitx5
       ];
       waylandFrontend = true;
       systemd.enable = false;
@@ -51,8 +50,8 @@
             Font = "Source Han Sans HW SC 13";
             MenuFont = "Symbols Nerd Font Mono 13";
             TrayFont = "Source Han Sans HW SC Bold 13";
-            Theme = "catppuccin-latte-blue";
-            DarkTheme = "catppuccin-mocha-blue";
+            Theme = "OriLight";
+            DarkTheme = "OriDark";
             UseDarkTheme = true;
           };
           clipboard.globalSection = {
@@ -60,7 +59,7 @@
             "Number of entries" = 0;
           };
           keyboard.globalSection = {
-            PageSize = 10;
+            PageSize = 9;
             PrevCandidate = "";
             NextCandidate = "";
             "Choose Modifier" = "None";

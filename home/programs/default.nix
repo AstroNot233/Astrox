@@ -2,6 +2,7 @@
   imports = [
     ./axlmc
     ./bat
+    ./btop
     ./carapace
     ./fastfetch
     ./ghostty
@@ -15,6 +16,7 @@
     ./noctalia
     ./nushell
     ./obs-studio
+    ./qq
     ./ssh
     ./starship
     ./yazi

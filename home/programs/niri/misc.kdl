@@ -47,7 +47,7 @@ hotkey-overlay {
 
 blur {
     passes 3
-    offset 3.0
+    offset 1.5
     noise 0.02
     saturation 1.5
 }

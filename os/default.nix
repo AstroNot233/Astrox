@@ -7,7 +7,6 @@
     ./hardware
     ./i18n
     ./nix
-    ./nixpkgs
     ./programs
     ./security
     ./services

@@ -32,6 +32,12 @@
       rev = "f0e995afb03a757da3833caf0d625df26522df89";
       shallow = true;
     };
+    qq = {
+      type = "git";
+      url = "ssh://git@github.com/SHORiN-KiWATA/linuxqq-wayland-fix.git";
+      shallow = true;
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
   };
   outputs =
     inputs:
@@ -47,6 +53,7 @@
         astrox = nixpkgs.lib.nixosSystem {
           specialArgs = globalArgs;
           modules = [
+            ./nixpkgs
             ./hardware-config.nix
             ./os
           ];
@@ -57,8 +64,10 @@
           pkgs = nixpkgs.legacyPackages.${hostPlatform};
           extraSpecialArgs = globalArgs;
           modules = [
+            ./nixpkgs
             axlmc.homeModules
             kbdstat.homeModules.default
+            qq.homeModules.default
             ./home
           ];
         };
@@ -67,7 +76,6 @@
         ${hostPlatform}.default = nixpkgs.legacyPackages.${hostPlatform}.mkShell {
           packages = with nixpkgs.legacyPackages.${hostPlatform}; [
             go
-            mpich
             pnpm
             python3
           ];
